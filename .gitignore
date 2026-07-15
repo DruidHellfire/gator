@@ -1,0 +1,5 @@
+# Compiled binary
+/gator
+
+# Local config (contains DB credentials)
+.gatorconfig.json
